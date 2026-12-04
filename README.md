@@ -1,7 +1,7 @@
 # 👋 Olá, seja bem-vindo(a)!
 
-Sou **Yuri Lobo**, desenvolvedor multidisciplinar com foco em **Programação**, **Desenvolvimento de Jogos**, **Robótica com Arduino**, **Criação Digital** e **Edição de Vídeo**. Neste repositório, você encontrará uma curadoria dos meus principais projetos, estudos e experimentos criativos, sempre buscando unir **tecnologia, design, programação, edição e customização**.
-
+Sou **Yuri Lobo**, desenvolvedor multidisciplinar com foco em **Programação**, **Desenvolvimento de Jogos**, **Robótica com Arduino**, **Criação Digital** e **Edição de Vídeo**. Neste repositório, você encontrará uma curadoria dos meus principais projetos, estudos e experimentos criativos, sempre buscando unir **tecnologia, design, programação, edição e customização** e sabedoria de prompt no **Claude, OpenAi, Deepseek**
+> Não uso ia nos meus códigos
 ---
 
 ## 🌐 Conecte-se comigo
