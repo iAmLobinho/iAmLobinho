@@ -56,14 +56,16 @@ Alguns dos projetos que representam bem minhas habilidades técnicas e criativas
 
 - 💡 **[Led ARG Responsive](https://github.com/iAmLobinho/LedResponsive)**  
 - 🎮 **[Mega Asteroider Ex](https://github.com/iAmLobinho/Mega-Asteroider-Ex)**
--  👁️ **[Lutthør Horror](https://github.com/iAmLobinho/LutthorHorror)**  
+-  👁️ **[Lutthør Horror](https://github.com/iAmLobinho/LutthorHorror)**
+- 🤖 **[Yummiko Assistant](https://github.com/iAmLobinho/Yummiko-Assistant)**
+- ➕ **[Calculadora em Java](https://github.com/iAmLobinho/Calculadora-em-java)**
 
 ---
 
 ## 🔮 Próximo Projeto
 Atualmente em desenvolvimento:
 
-- 🤖 **[Yummiko Assistant](https://github.com/iAmLobinho/Yummiko-Assistant)**
+- Em breve
 
 ---
 
