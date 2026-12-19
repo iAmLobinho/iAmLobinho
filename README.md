@@ -4,18 +4,6 @@ Sou **Yuri Lobo**, desenvolvedor multidisciplinar com foco em **Programação**,
 > Não uso ia nos meus códigos
 ---
 
-## 🌐 Conecte-se comigo
-<div>
-  <a href="https://youtube.com/@sou_olobinho" target="_blank">
-    <img loading="lazy" src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white">
-  </a>
-  <a href="https://www.instagram.com/yurim.lobo" target="_blank">
-    <img loading="lazy" src="https://img.shields.io/badge/Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-  </a>
-</div>
-
----
-
 ## 💻 Tecnologias & Linguagens
 Experiência prática em desenvolvimento web, jogos, automação e ambientes multiplataforma:
 
