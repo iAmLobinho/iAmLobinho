@@ -47,13 +47,13 @@ Alguns dos projetos que representam bem minhas habilidades técnicas e criativas
 -  👁️ **[Lutthør Horror](https://github.com/iAmLobinho/LutthorHorror)**
 - 🤖 **[Yummiko Assistant](https://github.com/iAmLobinho/Yummiko-Assistant)**
 - ➕ **[Calculadora em Java](https://github.com/iAmLobinho/Calculadora-em-java)**
+- 🖊️ **[TodoList em Java](https://github.com/iAmLobinho/TodoList-com-Java)**
 
 ---
 
 ## 🔮 Próximo Projeto
 Atualmente em desenvolvimento:
 
-- 🎲 **[RPGaPP](https://github.com/iAmLobinho/RPGaPP)**
 
 ---
 
