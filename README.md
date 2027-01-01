@@ -54,6 +54,7 @@ Alguns dos projetos que representam bem minhas habilidades técnicas e criativas
 ## 🔮 Próximo Projeto
 Atualmente em desenvolvimento:
 
+- ⚙️ **[NeuralMap](https://github.com/iAmLobinho/NeuralMap)**
 
 ---
 
